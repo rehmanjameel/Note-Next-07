@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="220dp"
+    android:viewportWidth="300"
+    android:viewportHeight="220">
+
+    <path
+        android:pathData="M0,80
+                          C60,10 120,140 180,70
+                          C230,10 270,40 300,20
+                          L300,220
+                          L0,220 Z">
+
+        <gradient
+            android:type="linear"
+            android:startX="0"
+            android:startY="0"
+            android:endX="300"
+            android:endY="220"
+            android:startColor="#FFB56B"
+            android:endColor="#F06292" />
+
+    </path>
+
+</vector>
