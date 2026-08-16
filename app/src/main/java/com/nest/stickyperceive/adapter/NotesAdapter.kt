@@ -1,23 +1,31 @@
-package com.noto.notenest.adapter
+package com.nest.stickyperceive.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.noto.notenest.databinding.NoteItemBinding
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.databinding.NoteItemBinding
+import com.nest.stickyperceive.model.Note
 import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Date
 import java.util.Locale
+import com.nest.stickyperceive.R
 
 class NotesAdapter(
     private val onClick: (Note) -> Unit
 ) : ListAdapter<Note, NotesAdapter.NoteViewHolder>(
     DiffUtilCallback()
 ) {
-
+    private val stickyColors = listOf(
+        R.color.stickyYellow,
+        R.color.stickyPink,
+        R.color.stickyBlue,
+        R.color.stickyGreen,
+        R.color.stickyOrange,
+        R.color.stickyPurple
+    )
     inner class NoteViewHolder(
         private val binding: NoteItemBinding
     ) : RecyclerView.ViewHolder(binding.root) {
@@ -27,6 +35,15 @@ class NotesAdapter(
             binding.txtTitle.text = note.title
             binding.txtContent.text = note.content
             binding.txtDate.text = formatNoteDate(note.createdAt)
+
+            val colorRes = stickyColors[
+                (note.id % stickyColors.size).toInt()
+            ]
+
+            binding.stickyBackground.setColorFilter(
+                binding.root.context.getColor(colorRes),
+                android.graphics.PorterDuff.Mode.SRC_IN
+            )
 
             binding.root.setOnClickListener {
                 onClick(note)

@@ -1,4 +1,4 @@
-package com.noto.notenest
+package com.nest.stickyperceive
 
 import android.os.Bundle
 import android.view.View
@@ -8,9 +8,9 @@ import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import com.noto.notenest.databinding.ActivityAddNoteBinding
-import com.noto.notenest.db.NoteViewModel
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.databinding.ActivityAddNoteBinding
+import com.nest.stickyperceive.db.NoteViewModel
+import com.nest.stickyperceive.model.Note
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

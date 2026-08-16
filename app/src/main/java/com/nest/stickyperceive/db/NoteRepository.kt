@@ -1,6 +1,6 @@
-package com.noto.notenest.db
+package com.nest.stickyperceive.db
 
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.model.Note
 
 class NoteRepository(
     private val dao: NoteDao

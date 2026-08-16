@@ -62,18 +62,18 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Note"
-                        android:textSize="40sp"
+                        android:text="Sticky"
+                        android:textSize="30sp"
                         android:textStyle="bold"
                         android:textColor="#222222" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Nest"
-                        android:textSize="40sp"
+                        android:text="Perceive"
+                        android:textSize="30sp"
                         android:textStyle="bold"
-                        android:textColor="#FF7A8A" />
+                        android:textColor="@color/primary" />
 
                 </LinearLayout>
 
@@ -83,14 +83,14 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="bottom"
                     android:orientation="vertical"
-                    android:layout_marginTop="220dp"
+                    android:layout_marginTop="250dp"
                     android:layout_marginStart="10dp"
                     android:gravity="center">
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Where every idea"
+                        android:text="Ideas made simple,"
                         android:textSize="22sp"
                         android:textColor="@color/white"
                         android:textStyle="bold"/>
@@ -98,7 +98,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="finds its perfect"
+                        android:text=" thoughts made clear"
                         android:textSize="22sp"
                         android:textColor="@color/white"
                         android:textStyle="bold"/>

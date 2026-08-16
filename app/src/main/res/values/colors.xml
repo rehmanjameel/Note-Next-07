@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="black">#FF16151A</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="primary">#FF8A65</color>
-    <color name="secondary">#F06292</color>
-    <color name="background">#FFF8F5</color>
-    <color name="textDark">#333333</color>
+    <color name="primary">#7C5CFC</color>
+    <color name="secondary">#A78BFA</color>
+    <color name="background">#F8F7FC</color>
+    <color name="textDark">#242229</color>
+
+    <color name="stickyYellow">#FFF4A3</color>
+    <color name="stickyPink">#FFB6C9</color>
+    <color name="stickyBlue">#A9D8FF</color>
+    <color name="stickyGreen">#B8E6B8</color>
+    <color name="stickyOrange">#FFD09A</color>
+    <color name="stickyPurple">#D8C2FF</color>
 </resources>

@@ -1,10 +1,10 @@
-package com.noto.notenest.db
+package com.nest.stickyperceive.db
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.viewModelScope
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.model.Note
 import kotlinx.coroutines.launch
 
 class NoteViewModel(

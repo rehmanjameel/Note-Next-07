@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NoteNest"
+rootProject.name = "StickyPerceive"
 include(":app")

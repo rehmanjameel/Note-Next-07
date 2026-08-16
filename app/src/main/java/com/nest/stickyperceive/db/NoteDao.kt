@@ -1,4 +1,4 @@
-package com.noto.notenest.db
+package com.nest.stickyperceive.db
 
 import androidx.lifecycle.LiveData
 import androidx.room.Dao
@@ -6,7 +6,7 @@ import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.Query
 import androidx.room.Update
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.model.Note
 
 @Dao
 interface NoteDao {

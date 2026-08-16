@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="150dp"
+    android:viewportWidth="300"
+    android:viewportHeight="150">
+
+    <path
+        android:name="paper"
+        android:fillColor="#FFF4A3"
+        android:pathData="
+            M 18,18
+            Q 20,12 28,14
+            Q 75,10 110,14
+            Q 150,8 190,14
+            Q 235,10 272,15
+            Q 282,14 284,24
+
+            Q 288,55 284,78
+            Q 288,105 283,132
+            Q 280,140 272,138
+
+            Q 230,142 195,138
+            Q 150,143 112,138
+            Q 70,142 28,137
+            Q 18,140 17,130
+
+            Q 13,105 17,80
+            Q 12,52 18,18
+            Z" />
+
+</vector>

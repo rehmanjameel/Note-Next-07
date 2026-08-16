@@ -1,4 +1,4 @@
-package com.noto.notenest.model
+package com.nest.stickyperceive.model
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

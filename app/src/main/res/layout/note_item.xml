@@ -1,72 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    xmlns:app="http://schemas.android.com/apk/res-auto">
+    android:layout_height="160dp"
+    android:layout_margin="8dp"
+    android:elevation="6dp">
 
-    <com.google.android.material.card.MaterialCardView
+    <!-- Sticky paper -->
+    <ImageView
+        android:id="@+id/stickyBackground"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_margin="10dp"
-        app:strokeWidth="0dp"
+        android:layout_height="match_parent"
+        android:src="@drawable/sticky_note"
+        android:scaleType="fitXY"
+        android:contentDescription="@null" />
 
-        >
+    <!-- Pin -->
+    <ImageView
+        android:id="@+id/stickyPin"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="0dp"
+        android:src="@drawable/sticky_pin"
+        android:contentDescription="@null" />
 
-        <LinearLayout
+    <!-- Note content -->
+    <LinearLayout
+        android:id="@+id/noteContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="32dp"
+        android:paddingTop="38dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="20dp">
+
+        <TextView
+            android:id="@+id/txtTitle"
             android:layout_width="match_parent"
-            android:layout_height="80dp"
-            android:orientation="horizontal"
-            android:layout_margin="0dp"
-            android:background="@color/white"
-            android:weightSum="2">
+            android:layout_height="wrap_content"
+            android:textColor="@color/textDark"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end" />
 
-            <View
-                android:id="@+id/bottomLine"
-                android:layout_width="2dp"
-                android:layout_height="match_parent"
-                android:background="@drawable/gradient_shape"
-                android:layout_weight="0.1"
-                />
+        <TextView
+            android:id="@+id/txtContent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/textDark"
+            android:textSize="14sp"
+            android:maxLines="3"
+            android:ellipsize="end" />
 
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:layout_marginEnd="5dp"
-                android:layout_marginStart="10dp"
-                android:layout_marginVertical="10dp"
-                android:layout_weight="1.8">
+        <TextView
+            android:id="@+id/txtDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:textColor="@color/textDark"
+            android:textSize="11sp"
+            android:textStyle="bold" />
 
-                <TextView
-                    android:layout_height="wrap_content"
-                    android:layout_width="wrap_content"
-                    android:id="@+id/txtTitle"
-                    android:textStyle="bold"
-                    android:textColor="@color/black"
-                    />
+    </LinearLayout>
 
-                <TextView
-                    android:layout_height="wrap_content"
-                    android:layout_width="wrap_content"
-                    android:id="@+id/txtContent"
-                    android:textColor="@color/black"
-                    android:maxLines="2"
-                    android:ellipsize="end"
-                    />
-
-
-            </LinearLayout>
-            <TextView
-                android:layout_height="wrap_content"
-                android:layout_width="wrap_content"
-                android:id="@+id/txtDate"
-                android:textColor="@color/secondary"
-                android:layout_weight="0.2"
-                android:layout_marginHorizontal="5dp"
-                android:layout_gravity="center_vertical|end"/>
-
-        </LinearLayout>
-
-    </com.google.android.material.card.MaterialCardView>
-
-</LinearLayout>
+</FrameLayout>

@@ -2,12 +2,12 @@
 <shape xmlns:android="http://schemas.android.com/apk/res/android">
 
     <corners
-        android:topLeftRadius="140dp"
-        android:topRightRadius="40dp" />
+        android:bottomRightRadius="140dp"
+        android:topLeftRadius="140dp" />
 
     <gradient
-        android:startColor="#FFB56B"
-        android:endColor="#F06292"
+        android:startColor="@color/secondary"
+        android:endColor="@color/primary"
         android:angle="45" />
 
 </shape>

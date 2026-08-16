@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.noto.notenest"
+    namespace = "com.nest.stickyperceive"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.noto.notenest"
+        applicationId = "com.nest.stickyperceive"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

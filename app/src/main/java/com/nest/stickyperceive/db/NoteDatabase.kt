@@ -1,10 +1,10 @@
-package com.noto.notenest.db
+package com.nest.stickyperceive.db
 
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
-import com.noto.notenest.model.Note
+import com.nest.stickyperceive.model.Note
 
 @Database(
     entities = [Note::class],

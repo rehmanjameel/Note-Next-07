@@ -1,17 +1,17 @@
-package com.noto.notenest
+package com.nest.stickyperceive
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.noto.notenest.adapter.NotesAdapter
-import com.noto.notenest.databinding.ActivityMainBinding
-import com.noto.notenest.db.NoteViewModel
+import com.nest.stickyperceive.adapter.NotesAdapter
+import com.nest.stickyperceive.databinding.ActivityMainBinding
+import com.nest.stickyperceive.db.NoteViewModel
 import kotlin.jvm.java
 
 class MainActivity : AppCompatActivity() {
@@ -36,14 +36,21 @@ class MainActivity : AppCompatActivity() {
 
         setupRecyclerView()
 
-        binding.fabAdd.setOnClickListener {
+        binding.addPerceive.setOnClickListener {
             startActivity(
                 Intent(this, AddNoteActivity::class.java)
             )
         }
 
         viewModel.notes.observe(this) {
-            adapter.submitList(it)
+            it?.let {
+                adapter.submitList(it)
+            }
+            if (it.isEmpty()) {
+                binding.noContent.visibility = View.VISIBLE
+            } else {
+                binding.noContent.visibility = View.GONE
+            }
         }
     }
 
